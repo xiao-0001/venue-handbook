@@ -2,154 +2,165 @@
   "id": "iclr",
   "name": "ICLR",
   "full_name": "International Conference on Learning Representations",
-  "edition": "ICLR 2026（2027 年版尚未公布）",
+  "edition": "ICLR 2027",
   "order": 3,
-  "summary": "投稿 9 頁、rebuttal 和 camera-ready 可到 10 頁；重大的 LLM 使用要另立章節揭露，掛名 3 篇以上的作者至少要審 6 篇。",
+  "summary": "投稿 9 頁、rebuttal 和 camera-ready 可到 10 頁；論文必須附 AI 使用揭露章節，每篇至少要有一位作者登記審 3 篇，沒發表過主要會議論文的作者今年最多投 1 篇。",
   "sources": [
     {
-      "file": "iclr2026_cfp.txt",
-      "title": "ICLR 2026 徵稿說明",
-      "url": "https://iclr.cc/Conferences/2026/CallForPapers",
-      "captured": "2026/11/02"
+      "file": "iclr2027_cfp.txt",
+      "title": "ICLR 2027 徵稿說明",
+      "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+      "captured": "2026/12/21"
     },
     {
-      "file": "iclr2026_authorguide.txt",
-      "title": "ICLR 2026 作者指南",
-      "url": "https://iclr.cc/Conferences/2026/AuthorGuide",
-      "captured": "2026/11/02"
+      "file": "iclr2027_authorguide.txt",
+      "title": "ICLR 2027 作者指南",
+      "url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "iclr2027_aipolicy.txt",
+      "title": "ICLR 2027 作者 AI 使用政策",
+      "url": "https://iclr.cc/Conferences/2027/AIPolicyForAuthors",
+      "captured": "2026/12/21"
     }
   ],
   "sections": {
     "pages": [
       {
-        "zh": "投稿時主文須在 9 頁以內。",
+        "zh": "投稿時主文應在 9 頁以內。",
         "quote": "At the time of submission, the main text should be 9 pages or fewer",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "討論/rebuttal 階段與 camera-ready 的頁數上限提高到 10 頁。",
         "quote": "During the discussion/rebuttal phase and for the camera ready, the page limit will be increased to 10 pages to allow for new results/discussions.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
+      },
+      {
+        "zh": "頁數上限嚴格執行，主文超過上限的論文會被 desk reject。",
+        "quote": "This limit will be strictly enforced. Papers with main text beyond the page limit will be desk-rejected.",
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "參考文獻不計入頁數上限，且頁數不限。",
         "quote": "The list of references does not count towards the page limit, and unlimited additional pages are allowed for the bibliography/references.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "選填的 ethics statement 不計入頁數上限，但不應超過 1 頁。",
         "quote": "The optional ethics statement will not count toward the page limit, but should not be more than 1 page.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       }
     ],
     "anonymity": [
       {
         "zh": "主文或補充材料中洩漏作者身分的論文會被 desk reject。",
         "quote": "Any paper where author identity is revealed in either the main text or the supplementary material will be desk rejected.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "同作者的相關 arXiv 論文不會破壞匿名；若引用應以第三人稱。",
         "quote": "Note that related arxiv papers by the same authors do not break anonymity; if cited, these should be cited in third person.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "審稿期間可以將論文投到 arXiv 等典藏平台。",
         "quote": "Submission of the paper to archival repositories such as arXiv is allowed during the review period.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "arXiv 上有幾乎相同的版本不違反匿名政策，只要不明確提及它。",
         "quote": "I have a nearly identical version on arxiv. Does this violate the anonymity policy? No, so long as you do not refer to it explicitly.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       }
     ],
     "appendix": [
       {
         "zh": "參考文獻後可放任意頁數的附錄，但審稿人沒有義務閱讀。",
         "quote": "Authors may use as many pages of appendices (after the bibliography) as they wish, but reviewers are not required to read the appendix.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "附錄可放在主 PDF 參考文獻之後，也可作為獨立的補充材料檔案。",
         "quote": "Either is allowed: you can include the appendices at the end of the main pdf after the references, or you can include it as a separate file for the supplementary materials.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "補充材料與主論文同一個截止時間。",
-        "quote": "Supplementary material is due at the same time as the main paper.",
-        "file": "iclr2026_authorguide.txt"
+        "quote": "The deadline is the same for the full paper and for the supplementary materials.",
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "審稿人被鼓勵但不被要求審閱補充材料。",
         "quote": "Note that reviewers are encouraged, but not required to review supplementary material during the review process.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       }
     ],
     "llm": [
       {
-        "zh": "若 LLM 在研究構想或寫作中扮演重要角色，須另立 LLM usage 章節說明。",
-        "quote": "if LLMs played a significant role in research ideation and/or writing to the extent that they could be regarded as a contributor, then authors should describe the precise role of the LLM in a separate section on LLM usage.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "論文中必須有一個 AI 使用揭露章節，這個章節不計入頁數上限。",
+        "quote": "we require authors to disclose AI use in a mandatory section in their paper (this section will not be counted towards the page limit).",
+        "file": "iclr2027_aipolicy.txt"
       },
       {
-        "zh": "LLM usage 章節可放在附錄、不計頁數；未揭露重大 LLM 使用可能遭 desk reject。",
-        "quote": "This section can appear in the appendix, and will not be considered as part of the page limit. Not disclosing significant LLM usage can lead to desk rejection of the paper.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "作者須在論文本文和投稿表單中明確說明如何使用 LLM。",
+        "quote": "We ask that authors explicitly state how they used LLMs in their submission, both in the paper’s text as well as in the paper submission form.",
+        "file": "iclr2027_aipolicy.txt"
       },
       {
-        "zh": "作者需對以其名義撰寫的內容負全責，包括 LLM 產生的內容。",
-        "quote": "authors should understand that they take full responsibility for the contents written under their name, including content generated by LLMs",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "用 AI 產生合成資料集、發展理論模型、提出數學主張或協助寫證明，屬於「必須揭露」的項目。",
+        "quote": "Required : Generate synthetic data sets, help develop theoretical models or conceptual frameworks, formulate mathematical claims, provide critical ingredients for proving mathematical claims, assist in the writing of proofs",
+        "file": "iclr2027_aipolicy.txt"
       },
       {
-        "zh": "LLM 不具作者資格。",
-        "quote": "LLMs are not eligible for authorship.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "用 AI 設計問卷題目、製作或修改圖表、建議實驗參數或撰寫修改程式碼，屬於「建議揭露」的項目。",
+        "quote": "Recommended : Formulate questions for surveys or interviews, create or modify scientific figures or images, suggest experimental parameters, create or edit software code",
+        "file": "iclr2027_aipolicy.txt"
+      },
+      {
+        "zh": "LLM 產生的重大不實、抄襲或誤述視為作者違反 Code of Ethics，可能導致 desk reject。",
+        "quote": "a substantial falsehood, instance of plagiarism, or misrepresentation produced by an LLM would be considered a Code of Ethics violation on the part of the paper’s authors, and might lead to desk rejection of the paper.",
+        "file": "iclr2027_aipolicy.txt"
       }
     ],
     "rebuttal": [
       {
-        "zh": "審稿公布後作者可在 OpenReview 回覆，並可在公開討論期結束（12/3）前修改論文。",
-        "quote": "Once reviews have been posted, authors can post responses to the reviews as comments on OpenReview Authors can also revise their paper until the end of the public discussion period (Dec 3).",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "審稿公布後作者可在 OpenReview 回覆，並可在公開討論期結束（11/18）前修改論文。",
+        "quote": "Once reviews have been posted, authors can post responses to the reviews as comments on OpenReview Authors can also revise their paper until the end of the public discussion period (Nov 18).",
+        "file": "iclr2027_authorguide.txt"
       },
       {
-        "zh": "rebuttal 修訂版的頁數上限為 10 頁。",
-        "quote": "For rebuttal revisions, how many pages are allowed? The page limit is identical with the submission version (10 pages).",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "rebuttal 修訂版的頁數上限和 camera-ready 版相同（10 頁）。",
+        "quote": "For rebuttal revisions, how many pages are allowed? The page limit is identical with the camera-ready version (10 pages).",
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "每則留言有字數上限，但留言數量不限。",
         "quote": "There is a word limit for each comment, but there is no limit on the number of comments",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       },
       {
         "zh": "AC 與審稿人可忽略與原始論文差異過大的修改。",
         "quote": "Area chairs and reviewers reserve the right to ignore changes that are significantly different from the original paper.",
-        "file": "iclr2026_authorguide.txt"
+        "file": "iclr2027_authorguide.txt"
       }
     ],
     "special": [
       {
-        "zh": "掛名 3 篇以上的作者須至少審 6 篇，未在 rebuttal 階段前完成者其投稿可能被 desk reject。",
-        "quote": "All authors who are on 3 or more papers must serve as a reviewer for at least 6 papers. Authors in this category that fail to finish reviews by rebuttal stage may have their paper submissions desk rejected.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "如果你和所有共同作者都沒有在主要 ML 會議或期刊發表過論文，今年最多只能投 1 篇。",
+        "quote": "if you, and all of your co-authors, have never had a paper accepted for publication in a major machine learning conference or journal, you may submit at most one paper to ICLR this year.",
+        "file": "iclr2027_authorguide.txt"
       },
       {
-        "zh": "若投稿沒有任何作者註冊為審稿人，論文會被 desk reject。",
-        "quote": "If none of the authors are registered as a reviewer, it will result in desk rejection for the paper.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "每篇投稿至少要有一位作者登記審至少 3 篇論文。",
+        "quote": "all submissions must have at least one author who is registered to review at least 3 papers.",
+        "file": "iclr2027_authorguide.txt"
       },
       {
-        "zh": "投稿截止後撤稿的論文仍會公開保留在 OpenReview 的 withdrawn papers 區。",
-        "quote": "if an author chooses to withdraw a submission, it will remain hosted by OpenReview in a publicly visible \"withdrawn papers\" section.",
-        "file": "iclr2026_authorguide.txt"
-      },
-      {
-        "zh": "主文超過頁數上限的論文會被 desk reject，且嚴格執行。",
-        "quote": "This limit will be strictly enforced. Papers with main text beyond the page limit will be desk-rejected.",
-        "file": "iclr2026_authorguide.txt"
+        "zh": "掛名 3 篇以上的作者須至少審 6 篇，未在 rebuttal 階段前完成完整、高品質審稿者，其投稿可能被 desk reject。",
+        "quote": "All authors who are on 3 or more papers must serve as a reviewer for at least 6 papers. Authors in this category that fail to produce complete, high-quality reviews by the rebuttal stage may have their paper submissions desk rejected.",
+        "file": "iclr2027_authorguide.txt"
       }
     ]
   }
