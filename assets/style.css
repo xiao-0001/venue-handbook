@@ -62,3 +62,13 @@ footer.site { max-width: 960px; margin: 0 auto; padding: 16px; color: var(--mute
 .compare th, .compare td { border-bottom: 1px solid var(--line); padding: 10px; text-align: left; vertical-align: top; }
 .compare thead th { background: var(--accent-soft); }
 .compare tbody th { white-space: nowrap; color: var(--muted); font-weight: 600; }
+
+/* 比較表：會議變多後改成固定欄寬、左右捲動，項目欄固定在左邊 */
+.compare { width: max-content; min-width: 100%; table-layout: fixed; font-size: .85rem; line-height: 1.6; }
+.compare thead th, .compare td { width: 210px; min-width: 210px; }
+.compare th:first-child, .compare td:first-child { width: 104px; min-width: 104px; }
+.compare thead th { white-space: nowrap; }
+.compare th:first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); box-shadow: 1px 0 0 var(--line); }
+.compare thead th:first-child { background: var(--accent-soft); z-index: 2; }
+.compare td { padding: 12px 14px; }
+.compare tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--accent-soft) 35%, transparent); }
