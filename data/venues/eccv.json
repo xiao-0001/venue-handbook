@@ -1,0 +1,177 @@
+{
+  "id": "eccv",
+  "name": "ECCV",
+  "full_name": "European Conference on Computer Vision",
+  "edition": "ECCV 2026",
+  "order": 9,
+  "summary": "正文 14 頁（LNCS 格式，不含參考文獻）且不能放附錄，rebuttal 只有一頁 PDF；引用不存在的文獻會被拒，作者會自動加入審稿人池。",
+  "sources": [
+    {
+      "file": "eccv2026_cfp.txt",
+      "title": "ECCV 2026 徵稿說明",
+      "url": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "eccv2026_policies.txt",
+      "title": "ECCV 2026 投稿政策",
+      "url": "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "eccv2026_faq.txt",
+      "title": "ECCV 2026 作者 FAQ",
+      "url": "https://eccv.ecva.net/Conferences/2026/FAQs",
+      "captured": "2026/12/21"
+    }
+  ],
+  "sections": {
+    "pages": [
+      {
+        "zh": "論文上限 14 頁（含圖表），使用 Springer 的 LNCS 格式；另可加只含參考文獻的頁面。",
+        "quote": "Papers are limited to 14 pages, including figures and tables, in the LNCS style of Springer. Additional pages containing only cited references are allowed.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "未妥善匿名、未用模板或超過 14 頁（不含參考文獻）的論文可能不審即拒。",
+        "quote": "Papers that are not properly anonymized, do not use the template, or have more than 14 pages (excluding references) may be rejected without review.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "模板自 ECCV 2024 後已改版，必須使用新模板，不能用舊會議的模板。",
+        "quote": "Note also that the template has changed since ECCV 2024. Authors must thus use this new template instead of templates from older conferences.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "使用其他字型會被視為大幅更動模板，導致 desk reject。",
+        "quote": "Using another font might lead to more content being included in the page limit and will thus be treated as a significant change to the template, which will lead to desk-rejection.",
+        "file": "eccv2026_policies.txt"
+      }
+    ],
+    "anonymity": [
+      {
+        "zh": "雙盲審稿：論文與補充材料中都不得出現可辨識作者的資訊（例如致謝同事或計畫編號）。",
+        "quote": "Authors must not provide information that may identify themselves in the paper (e.g., by acknowledging co-workers or grant IDs) and in the supplementary material",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "可以把投稿放上 arXiv，但不能標示為 ECCV 投稿，否則有 desk reject 的風險。",
+        "quote": "Q. Can I post my submission on arXiv?\n\nA. Yes. But you cannot label it as an ECCV submission, otherwise this would be at risk of desk rejection.",
+        "file": "eccv2026_faq.txt"
+      },
+      {
+        "zh": "依一稿多投政策的定義，arXiv 預印本和大學技術報告不算 publication。",
+        "quote": "Under the above definition, arXiv preprints and university technical reports are not considered publications.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "明確標為 ECCV 投稿的論文，在作者收到最終結果前不得與媒體討論，也不得在社群媒體宣傳或討論。",
+        "quote": "Any work explicitly identified as an ECCV submission cannot be discussed with the media and cannot be advertised and discussed on social media until the final decision is released to authors.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "投稿版不可放致謝，致謝只應放在 camera-ready 版本。",
+        "quote": "Q. Are acknowledgements permitted in the submitted paper?\n\nA. NO, acknowledgements should only be included in the camera-ready paper.",
+        "file": "eccv2026_faq.txt"
+      }
+    ],
+    "appendix": [
+      {
+        "zh": "投稿正文不允許放附錄。",
+        "quote": "Note that no Appendices are permitted in the main submission.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "補充材料截止日（Mar 12, 2026, 11:00 PM CET）前，可選擇提交投稿時已完成、但因格式或篇幅限制放不進正文的材料。",
+        "quote": "By the supplementary material deadline (Mar 12, 2026, at 11:00 PM CET), the authors may optionally submit additional material that was ready at the time of paper submission but could not be included due to constraints of format or space.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "審稿人被鼓勵但沒有義務看補充材料。",
+        "quote": "Reviewers will be encouraged to look at the supplementary material, but are not obligated to do so.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "補充材料不可包含改進版方法的結果，也不可包含更新或修正後的投稿 PDF。",
+        "quote": "It may not include results obtained with an improved version of the method (e.g., following additional parameter tuning or training), or an updated or corrected version of the submission PDF.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "不允許附匿名 GitHub 連結。",
+        "quote": "Q. Are anonymous GitHub links allowed?\n\nA. NO, because it runs a high risk of violating anonymity or circumventing length or deadline restrictions.",
+        "file": "eccv2026_faq.txt"
+      }
+    ],
+    "llm": [
+      {
+        "zh": "準備論文時可使用任何覺得有幫助的工具，但作者須對論文全部內容負責，包括不實陳述、事實錯誤或抄襲。",
+        "quote": "Authors may use any tools they find productive in preparing a paper, but must be aware that they are responsible for the entire content of their paper, including any misrepresentation, factual inaccuracy, or plagiarism.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "引用不存在的文獻，一經發現會被拒，也可能不審即拒。",
+        "quote": "Papers containing citations of non-existent material will be rejected when found, and may be rejected without review.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "被指控抄襲或內容錯誤時，「是 LLM 做的」不能當作辯解。",
+        "quote": "It is not a defense to a charge of plagiarism or of inaccuracy to argue that “an LLM did it”.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "投稿若被發現含 prompt injection，可能不審即 desk reject，作者也可能受到進一步處分。",
+        "quote": "Finally, if a submission is found to contain prompt injection, it may be desk-rejected without review, and the authors may be subject to further sanctions.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "LLM 可能重複訓練資料的內容，作者應留意由此產生的抄襲問題。",
+        "quote": "The authors should be aware that LLMs may repeat parts of their training data, which could cause plagiarism issues.",
+        "file": "eccv2026_policies.txt"
+      }
+    ],
+    "rebuttal": [
+      {
+        "zh": "Rebuttal 限一頁 PDF（含參考文獻），rebuttal 採雙欄格式。",
+        "quote": "The rebuttal is limited to a one-page PDF file including references (we use the two-column format for rebuttal only, to allow more space for responses)",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "超過一頁的回覆不會被審閱。",
+        "quote": "Responses longer than one page will simply not be reviewed.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "Rebuttal 必須保持匿名，不得放指向外部資料、影片、程式碼庫等的外部連結。",
+        "quote": "The rebuttal must maintain anonymity and cannot include external links to outside material, videos, code repositories, etc.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "作者應避免在 rebuttal 放入新貢獻或新實驗結果，尤其是審稿人沒有特別要求時。",
+        "quote": "Authors should refrain from including new contributions or experimental results in the rebuttal, especially when not specifically requested to do so by the reviewers.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "作者可另外提交給 Area Chair 的保密意見，但只應在特殊情況下使用。",
+        "quote": "Authors also have the possibility to submit a separate confidential comment to the Area Chair. Please do so only in exceptional circumstances.",
+        "file": "eccv2026_policies.txt"
+      }
+    ],
+    "special": [
+      {
+        "zh": "作者會被自動加入審稿人池，除非獲得豁免。",
+        "quote": "Authors will be automatically added to the reviewer pool unless they are exempted.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "有作者未完成 OpenReview profile 的論文會被 desk reject。",
+        "quote": "Papers with authors who have not completed their profiles will be desk-rejected.",
+        "file": "eccv2026_policies.txt"
+      },
+      {
+        "zh": "投稿時要選一個最能代表論文重點的主要 Contribution Type。",
+        "quote": "authors are asked to select one primary Contribution Type that best characterizes the main focus of their paper.",
+        "file": "eccv2026_policies.txt"
+      }
+    ]
+  }
+}

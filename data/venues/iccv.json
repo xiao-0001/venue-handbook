@@ -1,0 +1,156 @@
+{
+  "id": "iccv",
+  "name": "ICCV",
+  "full_name": "International Conference on Computer Vision",
+  "edition": "ICCV 2025",
+  "order": 8,
+  "summary": "8 頁（不含參考文獻），rebuttal 只有一頁 PDF 且不能放外部連結；引用不存在的文獻會被拒，每位作者最多投 25 篇。",
+  "sources": [
+    {
+      "file": "iccv2025_authorguide.txt",
+      "title": "ICCV 2025 作者指南",
+      "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "iccv2025_cfp.txt",
+      "title": "ICCV 2025 徵稿說明",
+      "url": "https://iccv.thecvf.com/Conferences/2025/CallForPapers",
+      "captured": "2026/12/21"
+    }
+  ],
+  "sections": {
+    "pages": [
+      {
+        "zh": "論文上限 8 頁（含圖表），另可加只含參考文獻的頁面。",
+        "quote": "Papers are limited to eight pages, including figures and tables, in the ICCV style. Additional pages containing only cited references are allowed.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "未妥善匿名、未用模板或超過 8 頁（不含參考文獻）者不審即拒。",
+        "quote": "Papers that are not properly anonymized, or do not use the template, or have more than eight pages (excluding references) will be rejected without review.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ],
+    "anonymity": [
+      {
+        "zh": "致謝（如同事、計畫編號）與補充材料中都不得出現可辨識作者的資訊。",
+        "quote": "Do not provide information that may identify the authors in the acknowledgments (e.g., co-workers and grant IDs) and in the supplementary material (e.g., titles in the movies, or attached papers).",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "可以把投稿放上 arXiv。",
+        "quote": "Q. Can I post my submission on arXiv?\n\nA. Yes.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "arXiv 預印本和大學技術報告不算正式發表。",
+        "quote": "Under the above definition, arXiv preprints and university technical reports are not considered as publications.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "引用自己正在他處同期投稿的論文時，應把匿名版本放進補充材料、引用它，並在正文說明本篇與其有實質差異。",
+        "quote": "you should (1) include anonymized versions of those papers in the supplementary material; (2) cite these anonymized papers; and (3) argue in the body of your paper why your ICCV submission is non-trivially different from these concurrent submissions.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "錄取前不得與媒體討論投稿論文，違反者論文會被移出會議與論文集。",
+        "quote": "Papers submitted to ICCV must not be discussed with the media until they have been officially accepted for publication. Violations of the embargo will result in the paper being removed from the conference and proceedings.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "任何把論文稱為「under submission to ICCV」的說法都違反政策。",
+        "quote": "However, please note that any mention of the paper as “under submission to ICCV” is in violation of the policy.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ],
+    "appendix": [
+      {
+        "zh": "可選擇提交因格式或篇幅限制無法放入的補充材料；審稿人被鼓勵但沒有義務看。",
+        "quote": "The authors may optionally submit additional material that could not be included due to constraints of format or space. The authors should refer to the contents of the supplementary material appropriately in the paper. Reviewers will be encouraged to look at it, but are not obligated to do so.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "補充材料可包含影片、證明、額外圖表、更詳細的實驗分析或投往他處的同期投稿。",
+        "quote": "Supplementary material may include videos, proofs, additional figures or tables, more detailed analysis of experiments presented in the paper, or a concurrent submission to another conference.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "鼓勵（但不要求）作者在補充材料中附上程式碼。",
+        "quote": "We encourage (but do not require) authors to upload their code as part of their supplementary material in order to help reviewers assess the quality of the work.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "論文與補充材料的截止日相同。",
+        "quote": "The deadline for both the paper and supplementary materials is now the same.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "補充材料的 PDF 沒有格式要求，只要清楚易讀，也可以用單欄排版。",
+        "quote": "The important thing is that supplementary PDFs are legible and neatly formatted. Many authors choose to use the official ICCV style for any supplementary PDFs as well, but this is not a must. Formatting supplementary documents in a single-column layout is permitted.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ],
+    "llm": [
+      {
+        "zh": "作者可以使用任何有幫助的工具準備論文，但要為論文中的錯誤陳述、事實錯誤或抄襲負責。",
+        "quote": "Authors may use any tools they find productive in preparing a paper, but must be aware that they are responsible for any misrepresentation, factual inaccuracy or plagiarism in their paper.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "引用不存在的文獻的論文一經發現就會被拒，且可能不審即拒。",
+        "quote": "Papers containing citations of non-existent material will be rejected when found, and may be rejected without review.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "「是 LLM 寫的」不能作為抄襲或內容錯誤的辯解。",
+        "quote": "It is not a defense to a charge of plagiarism or of inaccuracy to argue that \"an LLM did it\". You are responsible for what you submit.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ],
+    "rebuttal": [
+      {
+        "zh": "Rebuttal 限一頁 PDF，須用 ICCV 2025 Author Kit 的 rebuttal 模板，超過一頁不會被審閱。",
+        "quote": "The rebuttal is limited to a one page PDF file using the rebuttal template included in the ICCV 2025 Author Kit. Responses longer than one page will simply not be reviewed.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "Rebuttal 必須維持匿名，不能放程式碼、影片等外部連結。",
+        "quote": "The rebuttal must maintain anonymity. It cannot include links to external material such as code, videos, etc.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "作者應避免在 rebuttal 放新的貢獻或實驗結果，審稿人會被要求忽略這類內容。",
+        "quote": "Authors should refrain from including new contributions or experimental results in the rebuttal, especially when not specifically requested to do so by the reviewers. Reviewers are instructed to disregard any such contributions.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "ICCV 2025 的 rebuttal 期間為 2025 年 5 月 10～16 日。",
+        "quote": "Rebuttal Period:\nMay 10-16, 2025",
+        "file": "iccv2025_cfp.txt"
+      },
+      {
+        "zh": "作者也可另外提交給 area chair 的保密意見，但只限特殊情況。",
+        "quote": "Authors also have the possibility to submit a separate confidential comment to the area chair. Please do so only in exceptional circumstances.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ],
+    "special": [
+      {
+        "zh": "每位作者最多投 25 篇，且每位作者都必須擔任審稿人（除非在 ICCV 2025 有其他職務）。",
+        "quote": "Every author is required to serve as a reviewer (unless they hold another role in ICCV 2025).\n\n- The maximum number of submissions per author is limited to 25 papers.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "所有作者須在投稿截止日（3 月 7 日）前有有效的 OpenReview profile，否則會被 desk reject。",
+        "quote": "all authors of a paper must have a valid OpenReview profile by the submission deadline (March 7) to avoid desk rejection.",
+        "file": "iccv2025_authorguide.txt"
+      },
+      {
+        "zh": "論文註冊截止日（3 月 3 日）後不能增刪作者，只能調整順序。",
+        "quote": "To avoid undeclared conflicts, authors cannot be added or deleted after the paper registration deadline (March 3), but only reordered.",
+        "file": "iccv2025_authorguide.txt"
+      }
+    ]
+  }
+}

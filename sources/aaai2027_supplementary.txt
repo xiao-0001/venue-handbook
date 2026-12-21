@@ -1,0 +1,24 @@
+文件：AAAI_2027_補充材料說明
+來源：https://aaai.org/conference/aaai/aaai-27/supplementary-material/（2026/12/21 擷取）
+
+Supplementary Material
+
+Submissions must not contain pointers to supplementary material on the web, as this may violate both blind review and the policy that submissions cannot be changed after they are made available to reviewers. This includes links to anonymous repositories (e.g., Anonymous Github) and Anonymous datasets (e.g., on Hugging Face).
+
+However, authors have the option of submitting supplementary material in support of their submissions. Authors must be very careful not to violate the double blind review requirements in any supplementary material to prevent their paper from being summarily rejected. All such material is due no later than July 31.
+
+Authors can include one or more of the following:
+
+- A Supplementary Document (PDF) — Additional technical material supporting the paper, such as proofs, derivations, experimental details, dataset descriptions, or extended results.
+
+- A Supplementary Media Archive (ZIP) — Images, audio, video demonstrations, animations, or other multimedia content supporting the paper.
+
+- A Supplementary Code and Data Package (ZIP) — Source code, scripts, data, and instructions intended to help reviewers assess the reproducibility of the paper’s claims.
+
+If the full media contents, the full dataset or similar don’t fit within the allowed upload space, authors you should submit a representative subset instead.
+
+During review, the purpose of supplementary material is to assist reviewers. Authors are encouraged to share the supplementary material upon paper acceptance.
+
+Supplementary Document
+
+The length of main submissions is strictly limited, as already described. Authors may optionally submit a supplementary document (PDF) containing additional supporting information such as proofs of theorems that are stated in the main paper; additional information needed to reproduce experiments; further experimental results; figures and examples to illustrate technical claims; etc. The main submission may reference the supplementary material, but should be self contained. Reviewers will be instructed to make their acceptance evaluations based on the main submission, and will not be obliged to consult the supplementary material. If proofs or other supplementary matter are an important part of the contribution, their essential elements should be included in the main paper.

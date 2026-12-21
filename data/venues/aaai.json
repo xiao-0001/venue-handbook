@@ -1,0 +1,168 @@
+{
+  "id": "aaai",
+  "name": "AAAI",
+  "full_name": "AAAI Conference on Artificial Intelligence",
+  "edition": "AAAI 2027（AAAI-27）",
+  "order": 7,
+  "summary": "主文 7 頁、總長最多 9 頁（第 8～9 頁只能放參考文獻）；不能在論文裡放補充材料的網路連結，第一階段除了兩份審稿意見，還會加上一份 AI 產生的審稿意見。",
+  "sources": [
+    {
+      "file": "aaai2027_cfp.txt",
+      "title": "AAAI-27 主會議徵稿說明",
+      "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "aaai2027_submission.txt",
+      "title": "AAAI-27 投稿說明",
+      "url": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "aaai2027_review.txt",
+      "title": "AAAI-27 審稿流程",
+      "url": "https://aaai.org/conference/aaai/aaai-27/review-process/",
+      "captured": "2026/12/21"
+    },
+    {
+      "file": "aaai2027_supplementary.txt",
+      "title": "AAAI-27 補充材料說明",
+      "url": "https://aaai.org/conference/aaai/aaai-27/supplementary-material/",
+      "captured": "2026/12/21"
+    }
+  ],
+  "sections": {
+    "pages": [
+      {
+        "zh": "投稿 PDF 最多 9 頁，第 8～9 頁只能放參考文獻，也就是非參考文獻內容最多 7 頁。",
+        "quote": "The main submission PDF can have up to 9 pages, with pages 8–9 reserved exclusively for references. That is, the main paper can have up to 7 pages of non-references content.",
+        "file": "aaai2027_submission.txt"
+      },
+      {
+        "zh": "投稿須使用 AAAI 雙欄 camera-ready 格式，詳見 AAAI-27 author kit。",
+        "quote": "Papers must be formatted in AAAI two-column, camera-ready style; see the AAAI-27 author kit for details.",
+        "file": "aaai2027_submission.txt"
+      },
+      {
+        "zh": "審稿版應省略致謝；若有倫理聲明等內容，必須放在 7 頁內容頁之內。",
+        "quote": "Acknowledgements should be omitted from papers submitted for review, and any ethical statements or similar considerations, if included, must be included in the 7 content pages.",
+        "file": "aaai2027_submission.txt"
+      },
+      {
+        "zh": "所有作者都必須填寫 reproducibility checklist。",
+        "quote": "All authors must complete a reproducibility checklist to facilitate replication of the reported research.",
+        "file": "aaai2027_cfp.txt"
+      }
+    ],
+    "anonymity": [
+      {
+        "zh": "審稿版必須移除所有作者與單位資訊，可改放論文編號和關鍵字等資訊。",
+        "quote": "The authors must remove all author and affiliation information from their submission for review, and may replace it with other information, such as paper number and keywords.",
+        "file": "aaai2027_submission.txt"
+      },
+      {
+        "zh": "含有可辨識作者或單位資訊的論文，可能由 program chairs 裁量直接拒絕。",
+        "quote": "Ensure that no information is included that would identify the authors or their affiliations; papers including such information may be summarily rejected at the discretion of the program chairs.",
+        "file": "aaai2027_review.txt"
+      },
+      {
+        "zh": "論文以未經審查的 preprint（如 arXiv、社群媒體、個人網站）形式公開，不算違反雙盲規定。",
+        "quote": "it is acceptable for submitted work (1) to appear in a preliminary version as an unrefereed preprint (e.g., on arXiv.org, social media, personal websites)",
+        "file": "aaai2027_review.txt"
+      },
+      {
+        "zh": "投稿不應引用或指向非匿名的線上版本，線上版本也不應提到已投稿 AAAI-27，違反可能被直接拒絕。",
+        "quote": "the AAAI-27 submission should not include citations or other pointers to the non-anonymous material and the non-anonymous online material should not reference the fact that the work was submitted to AAAI-27; violations may lead to summary rejection.",
+        "file": "aaai2027_review.txt"
+      },
+      {
+        "zh": "引用自己先前的研究時，應以第三人稱撰寫。",
+        "quote": "Use the third person, rather than the first person.",
+        "file": "aaai2027_review.txt"
+      }
+    ],
+    "appendix": [
+      {
+        "zh": "審稿人會以主文做錄取判斷，不一定要看補充材料。",
+        "quote": "Reviewers will be instructed to make their acceptance evaluations based on the main submission, and will not be obliged to consult the supplementary material.",
+        "file": "aaai2027_supplementary.txt"
+      },
+      {
+        "zh": "補充材料可分三種：technical supplement、multimedia archive，以及 code and data archive。",
+        "quote": "Three kinds of supplementary material may be submitted alongside all papers: (1) technical supplement; (2) multimedia archive; and (3) code and data archive.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "補充材料截止日是論文截止日後 3 天。",
+        "quote": "The supplementary material deadline is 3 days after the paper submission deadline.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "論文不可放補充材料的網路連結，包括匿名 GitHub 和 Hugging Face 上的匿名資料集。",
+        "quote": "Submissions must not contain pointers to supplementary material on the web, as this may violate both blind review and the policy that submissions cannot be changed after they are made available to reviewers. This includes links to anonymous repositories (e.g., Anonymous Github) and Anonymous datasets (e.g., on Hugging Face).",
+        "file": "aaai2027_supplementary.txt"
+      },
+      {
+        "zh": "證明等補充內容若是貢獻的重要部分，其關鍵內容應放進主文。",
+        "quote": "If proofs or other supplementary matter are an important part of the contribution, their essential elements should be included in the main paper.",
+        "file": "aaai2027_supplementary.txt"
+      }
+    ],
+    "llm": [
+      {
+        "zh": "作者可以審慎使用生成式 AI 工具準備論文，但仍須對所有投稿內容負完全責任。",
+        "quote": "Authors may judiciously use generative AI tools, such as large language models and image generators, in preparing their scholarly manuscripts. However, authors remain fully responsible for all submitted material",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "抄襲、不存在的參考文獻或其他違反規範的情形，會受到相應處分。",
+        "quote": "Any instances of plagiarism (for example, unattributed or reproduced text), non-existent references, or other violations of the Code will be subject to appropriate sanctions.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "對 AAAI 審稿系統進行 prompt injection 攻擊屬於可處罰的倫理違規。",
+        "quote": "prompt-injection attacks on the AAAI review system (attempt to cause LLM or system to leak, bias, reassign, or reveal content)",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "用 LLM 改寫出近乎重複的投稿以求「多買幾張彩券」，也屬於可處罰的倫理違規。",
+        "quote": "parallel near-duplicate submissions (variants rewritten via LLM or cosmetic rewrites to obtain “multiple lottery tickets”)",
+        "file": "aaai2027_cfp.txt"
+      }
+    ],
+    "rebuttal": [
+      {
+        "zh": "只有沒在第一階段被拒的論文，才會在第二階段後有作者回覆的機會。",
+        "quote": "Author response after Phase 2, only for papers not rejected in Phase 1.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "作者回覆可以針對所有審稿意見，包括 AI 產生的審稿意見。",
+        "quote": "Authors may address their response to all of the provided reviews, including the AI-generated review.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "作者回覆用來回應審稿意見（兩個階段）中的問題或事實錯誤。",
+        "quote": "A single author feedback phase will give authors of papers from Phase 2 an opportunity to address questions or factual mistakes in reviews (from both phases)",
+        "file": "aaai2027_review.txt"
+      }
+    ],
+    "special": [
+      {
+        "zh": "第一階段有兩份審稿意見，另外加上一份 AI 產生、不參與決定的審稿意見。",
+        "quote": "Phase 1: Two reviews supplemented by one AI-generated, non-decisional review.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "每位作者最多只能掛名 10 篇 AAAI-27 投稿。",
+        "quote": "Authors may be listed on at most 10 AAAI-27 submissions.",
+        "file": "aaai2027_cfp.txt"
+      },
+      {
+        "zh": "所有符合資格的作者都須能擔任審稿人（輕量負擔），除非有特殊情況。",
+        "quote": "All qualified authors are required to be available to review (light load), unless extenuating circumstances apply.",
+        "file": "aaai2027_cfp.txt"
+      }
+    ]
+  }
+}
